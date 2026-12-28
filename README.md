@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Runtime: ONNX Runtime (Zero PyTorch/SciPy)](https://img.shields.io/badge/runtime-ONNX%20INT8%20(zero%20torch%2Fscipy)-0f766e.svg)](#quick-start--claim-verification)
 [![Target: Raspberry Pi 5](https://img.shields.io/badge/target-Raspberry%20Pi%205%20(Cortex--A76)-c2410c.svg)](#measured-raspberry-pi-5-performance)
+[![Demo: Live ORCA Hand](https://img.shields.io/badge/demo-YouTube%20(ORCA%20Hand%20V2.1)-dc2626.svg)](https://www.youtube.com/watch?v=kL7VsRMthss)
 
 An embedded-deployment study and standalone model release extending **WaveFormer** (*Chen et al., ["WaveFormer: A Lightweight Transformer Model for sEMG-based Gesture Recognition"](https://arxiv.org/abs/2506.11168), arXiv:2506.11168v3*, ETH Zurich Integrated Systems Laboratory / University of Bologna / University of Modena and Reggio Emilia) for **real-time closed-loop control of a 17-DOF anthropomorphic robotic hand on a headless Raspberry Pi 5 (4 GB)**.
 
@@ -136,6 +137,8 @@ print(intent_name, probs.round(3))
 ## Real-Time Robotic Hand Control Implementation
 
 As part of the **ETH Robotics Club HRI** project, `WaveFormer-Edge` was deployed end-to-end on a headless **Raspberry Pi 5 (4 GB)** reading a **Thalmic Myo armband** over BLE and controlling a **tendon-driven 17-DOF ORCA Hand V2.1** over ROS 2 Jazzy.
+
+**[Watch the live ORCA Hand V2.1 deployment demo on YouTube](https://www.youtube.com/watch?v=kL7VsRMthss)**
 
 Key systems highlights (full write-up in [`docs/robotic_hand_case_study.md`](docs/robotic_hand_case_study.md)):
 - **Single-board headless inference:** Only `numpy`, `onnxruntime`, `bleak`/`dl-myo`, and ROS 2 Jazzy run on the Pi; disabling the Myo IMU lifted BLE throughput to **`174–204 Hz`**, sustaining **`40 Hz` WaveFormer decoding** (`~3.9–4.6 ms` total per step).

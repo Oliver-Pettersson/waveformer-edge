@@ -4,6 +4,8 @@ As part of the **ETH Robotics Club HRI** project, `WaveFormer-Edge` was integrat
 
 This document summarizes how the model's outputs bridge into real physical hardware — kept separate from the core `waveformer_edge` package so researchers can study and reproduce the model without ROS 2, Bluetooth, or robotics dependencies.
 
+**Live demo video:** [WaveFormer-Edge running live on the ORCA Hand V2.1 (YouTube)](https://www.youtube.com/watch?v=kL7VsRMthss)
+
 ---
 
 ## System Architecture
