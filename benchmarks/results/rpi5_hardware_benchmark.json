@@ -1,0 +1,60 @@
+{
+  "device": "Raspberry Pi 5 (4 GB RAM)",
+  "soc": "Broadcom BCM2712 (4x ARM Cortex-A76 @ 2.4 GHz, 2 MB shared L3 cache)",
+  "os": "Ubuntu Server 24.04 aarch64",
+  "runtime": "onnxruntime CPUExecutionProvider (zero torch, zero scipy)",
+  "model": "waveformer_pi5_compact_int8.onnx",
+  "model_size_mb": 0.959,
+  "window_shape": [1, 1, 8, 100],
+  "num_runs": 200,
+  "mixed_rest_short_circuit_pct": 66.5,
+  "paper_reference": {
+    "source": "Chen et al., arXiv:2506.11168v3",
+    "hardware": "Intel x86 CPU (INT8 quantized, WaveFormer-Base ~3.1M params)",
+    "latency_ms": 6.75
+  },
+  "offline_benchmark_by_threads": {
+    "1": {
+      "active_mean_ms": 3.29,
+      "active_p50_ms": 3.28,
+      "active_p95_ms": 3.32,
+      "active_max_ms": 3.45,
+      "mixed_mean_ms": 1.33,
+      "mixed_p50_ms": 0.37,
+      "rss_mb": 76.7
+    },
+    "2": {
+      "active_mean_ms": 2.85,
+      "active_p50_ms": 2.83,
+      "active_p95_ms": 2.93,
+      "active_max_ms": 5.01,
+      "mixed_mean_ms": 1.19,
+      "mixed_p50_ms": 0.38,
+      "rss_mb": 76.7
+    },
+    "4": {
+      "active_mean_ms": 2.60,
+      "active_p50_ms": 2.56,
+      "active_p95_ms": 2.77,
+      "active_max_ms": 3.17,
+      "mixed_mean_ms": 1.10,
+      "mixed_p50_ms": 0.38,
+      "rss_mb": 76.9
+    }
+  },
+  "live_udp_mock_stream_10hz": {
+    "packets_sent": 21,
+    "packets_received": 21,
+    "dropped": 0,
+    "mean_compute_ms": 3.07,
+    "mean_transport_ms": 3.18,
+    "rss_mb": 78.3
+  },
+  "live_ros2_jazzy_40hz_deployment": {
+    "emg_hz_target": 200.0,
+    "emg_hz_measured_no_imu": "174-204 Hz",
+    "inference_hz_measured": 40.3,
+    "threads": 2,
+    "compute_ms_measured": "3.92-4.63 ms (includes full rest-gate + ONNX + calibration + ROS publish overhead)"
+  }
+}

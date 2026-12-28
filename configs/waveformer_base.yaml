@@ -1,0 +1,54 @@
+# WaveFormer-Base configuration matching Chen et al. (arXiv:2506.11168v3) adapted to 8-ch 200 Hz Myo sEMG
+
+preprocessing:
+  mode: "waveformer"
+  fs: 200
+  channels: 8
+  scale_divisor: 128.0
+  hand_choice: "right"
+  remove_dc: true
+
+model:
+  arch: "waveformer"
+  num_classes: 6                # 0:Relax, 1:Open, 2:Close, 3:Wave-In, 4:Wave-Out, 5:Pinch
+  channels: 8
+  input_channels: 1
+  window_size: 200              # 1.0 s window at 200 Hz
+  patch_size: [1, 20]           # 8 x 10 = 80 patches (+ 1 [CLS] = 81 tokens)
+  embed_dim: 256
+  depth: 6
+  num_heads: 8
+  mlp_ratio: 2.0                # 3,281,158 params, 281.53 MMACs
+  wt_levels: 3                  # 3-level 2D Haar (db1) wavelet conv
+  wt_type: "db1"
+  wt_kernel_size: 3
+  highfreq_dropout: 0.1
+  dropout: 0.1
+  drop_path: 0.1
+
+train:
+  data_root: "data/reactemg"
+  cache_dir: "data/cache"
+  dataset_selection: "epn_only"
+  epn_subset_percentage: 0.25   # ~77 subjects (subject-disjoint 90/10 split)
+  window_stride: 40
+  rescaling_range: [0.55, 1.80]
+  jitter_sigma: 0.004
+  channel_roll_prob: 0.0
+  channel_roll_max: 0
+  batch_size: 256
+  epochs: 16
+  lr: 0.0005
+  min_lr: 0.000001
+  weight_decay: 0.01
+  warmup_epochs: 3
+  label_smoothing: 0.05
+  grad_clip: 1.0
+  val_split_ratio: 0.10
+  seeds: [42]
+  device: "cuda"
+
+eval:
+  window_size: 200
+  step_size: 20                 # 10 Hz streaming evaluation cadence
+  max_files: 600

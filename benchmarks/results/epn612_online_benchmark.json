@@ -1,0 +1,603 @@
+{
+  "unseen_subjects": [
+    "trainingJSON_user122",
+    "trainingJSON_user154",
+    "trainingJSON_user167",
+    "trainingJSON_user171",
+    "trainingJSON_user185",
+    "trainingJSON_user266",
+    "trainingJSON_user36",
+    "trainingJSON_user42"
+  ],
+  "total_test_trials": 384,
+  "models": {
+    "Base PyTorch FP32 (W=200)": {
+      "edge": {
+        "file_mb": 39.499,
+        "bench": {
+          "threads_1": {
+            "mean_ms": 18.844041333844263,
+            "p95_ms": 20.563959982246153,
+            "rss_mb": 548.691968,
+            "peak_rss_mb": 551.780352,
+            "torch_imported": true
+          },
+          "threads_2": {
+            "mean_ms": 17.78215998938928,
+            "p95_ms": 20.458654919639226,
+            "rss_mb": 550.170624,
+            "peak_rss_mb": 554.573824,
+            "torch_imported": true
+          },
+          "threads_4": {
+            "mean_ms": 15.89514066465199,
+            "p95_ms": 17.00819005491212,
+            "rss_mb": 554.51648,
+            "peak_rss_mb": 557.236224,
+            "torch_imported": true
+          }
+        }
+      },
+      "cadence_10hz": {
+        "zero_shot": {
+          "step_acc": 0.8665649260168535,
+          "balanced_acc": 0.7161263003135795,
+          "macro_f1": 0.7107707028046125,
+          "per_class_acc": {
+            "Relax": 0.9364518176049316,
+            "Open": 0.5398351648351648,
+            "Close": 0.7615658362989324,
+            "Wave-In": 0.6571798188874515,
+            "Wave-Out": 0.7840095465393795,
+            "Pinch": 0.6177156177156177
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9192708333333334,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.8057859465198063,
+          "balanced_acc": 0.715995528507805,
+          "macro_f1": 0.6702563213363247,
+          "per_class_acc": {
+            "Relax": 0.8473393164717614,
+            "Open": 0.5824175824175825,
+            "Close": 0.67497034400949,
+            "Wave-In": 0.7244501940491591,
+            "Wave-Out": 0.7255369928400954,
+            "Pinch": 0.7412587412587412
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 264.8216125089675,
+          "rest_short_circuit_pct": 63.81129321212926,
+          "onset_median_ms": 402.5,
+          "onset_p90_ms": 740.0,
+          "missed_onsets": 7,
+          "offset_median_ms": 695.0,
+          "missed_offsets": 84
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.8057859465198063,
+          "balanced_acc": 0.715995528507805,
+          "macro_f1": 0.6702563213363247,
+          "per_class_acc": {
+            "Relax": 0.8473393164717614,
+            "Open": 0.5824175824175825,
+            "Close": 0.67497034400949,
+            "Wave-In": 0.7244501940491591,
+            "Wave-Out": 0.7255369928400954,
+            "Pinch": 0.7412587412587412
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 273.8778874918353,
+          "rest_short_circuit_pct": 63.81129321212926,
+          "onset_median_ms": 402.5,
+          "onset_p90_ms": 740.0,
+          "missed_onsets": 7,
+          "offset_median_ms": 695.0,
+          "missed_offsets": 84
+        }
+      }
+    },
+    "Base ONNX FP32 (W=200)": {
+      "edge": {
+        "file_mb": 13.421,
+        "bench": {
+          "threads_1": {
+            "mean_ms": 10.351452661367754,
+            "p95_ms": 11.190274928230792,
+            "rss_mb": 153.219072,
+            "peak_rss_mb": 159.031296,
+            "torch_imported": false
+          },
+          "threads_2": {
+            "mean_ms": 6.877164674612383,
+            "p95_ms": 7.438570051454008,
+            "rss_mb": 154.677248,
+            "peak_rss_mb": 158.969856,
+            "torch_imported": false
+          },
+          "threads_4": {
+            "mean_ms": 4.997626664116979,
+            "p95_ms": 5.349095049314201,
+            "rss_mb": 155.15648,
+            "peak_rss_mb": 159.817728,
+            "torch_imported": false
+          }
+        }
+      },
+      "cadence_10hz": {
+        "zero_shot": {
+          "step_acc": 0.8665649260168535,
+          "balanced_acc": 0.7161263003135795,
+          "macro_f1": 0.7107707028046125,
+          "per_class_acc": {
+            "Relax": 0.9364518176049316,
+            "Open": 0.5398351648351648,
+            "Close": 0.7615658362989324,
+            "Wave-In": 0.6571798188874515,
+            "Wave-Out": 0.7840095465393795,
+            "Pinch": 0.6177156177156177
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9192708333333334,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.8057859465198063,
+          "balanced_acc": 0.715995528507805,
+          "macro_f1": 0.6702563213363247,
+          "per_class_acc": {
+            "Relax": 0.8473393164717614,
+            "Open": 0.5824175824175825,
+            "Close": 0.67497034400949,
+            "Wave-In": 0.7244501940491591,
+            "Wave-Out": 0.7255369928400954,
+            "Pinch": 0.7412587412587412
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 442.4579624319449,
+          "rest_short_circuit_pct": 63.81129321212926,
+          "onset_median_ms": 402.5,
+          "onset_p90_ms": 740.0,
+          "missed_onsets": 7,
+          "offset_median_ms": 695.0,
+          "missed_offsets": 84
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.8057859465198063,
+          "balanced_acc": 0.715995528507805,
+          "macro_f1": 0.6702563213363247,
+          "per_class_acc": {
+            "Relax": 0.8473393164717614,
+            "Open": 0.5824175824175825,
+            "Close": 0.67497034400949,
+            "Wave-In": 0.7244501940491591,
+            "Wave-Out": 0.7255369928400954,
+            "Pinch": 0.7412587412587412
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 446.6350374859758,
+          "rest_short_circuit_pct": 63.81129321212926,
+          "onset_median_ms": 402.5,
+          "onset_p90_ms": 740.0,
+          "missed_onsets": 7,
+          "offset_median_ms": 695.0,
+          "missed_offsets": 84
+        }
+      }
+    },
+    "Base ONNX INT8 (W=200)": {
+      "edge": {
+        "file_mb": 4.103,
+        "bench": {
+          "threads_1": {
+            "mean_ms": 5.786983333528042,
+            "p95_ms": 6.275430042296648,
+            "rss_mb": 145.79712,
+            "peak_rss_mb": 150.65088,
+            "torch_imported": false
+          },
+          "threads_2": {
+            "mean_ms": 4.472345346584916,
+            "p95_ms": 4.797839978709817,
+            "rss_mb": 146.55488,
+            "peak_rss_mb": 150.85568,
+            "torch_imported": false
+          },
+          "threads_4": {
+            "mean_ms": 3.798804678954184,
+            "p95_ms": 4.142670100554824,
+            "rss_mb": 146.98496,
+            "peak_rss_mb": 151.076864,
+            "torch_imported": false
+          }
+        }
+      },
+      "cadence_10hz": {
+        "zero_shot": {
+          "step_acc": 0.8667639838099661,
+          "balanced_acc": 0.715591483378275,
+          "macro_f1": 0.7108102986932939,
+          "per_class_acc": {
+            "Relax": 0.9369957392802103,
+            "Open": 0.5398351648351648,
+            "Close": 0.7615658362989324,
+            "Wave-In": 0.6545924967658473,
+            "Wave-Out": 0.7840095465393795,
+            "Pinch": 0.6165501165501166
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.921875,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.8056532413243979,
+          "balanced_acc": 0.7155509806020669,
+          "macro_f1": 0.6698384184535783,
+          "per_class_acc": {
+            "Relax": 0.8473393164717614,
+            "Open": 0.5810439560439561,
+            "Close": 0.67497034400949,
+            "Wave-In": 0.723156532988357,
+            "Wave-Out": 0.7255369928400954,
+            "Pinch": 0.7412587412587412
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 305.06838744622655,
+          "rest_short_circuit_pct": 63.81129321212926,
+          "onset_median_ms": 402.5,
+          "onset_p90_ms": 740.0,
+          "missed_onsets": 7,
+          "offset_median_ms": 695.0,
+          "missed_offsets": 84
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.8056532413243979,
+          "balanced_acc": 0.7155509806020669,
+          "macro_f1": 0.6698384184535783,
+          "per_class_acc": {
+            "Relax": 0.8473393164717614,
+            "Open": 0.5810439560439561,
+            "Close": 0.67497034400949,
+            "Wave-In": 0.723156532988357,
+            "Wave-Out": 0.7255369928400954,
+            "Pinch": 0.7412587412587412
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 293.68780003278516,
+          "rest_short_circuit_pct": 63.81129321212926,
+          "onset_median_ms": 402.5,
+          "onset_p90_ms": 740.0,
+          "missed_onsets": 7,
+          "offset_median_ms": 695.0,
+          "missed_offsets": 84
+        }
+      }
+    },
+    "P2 Small-Compact ONNX FP32 (W=100)": {
+      "edge": {
+        "file_mb": 2.448,
+        "bench": {
+          "threads_1": {
+            "mean_ms": 1.7801440103600423,
+            "p95_ms": 2.139920101035386,
+            "rss_mb": 142.966784,
+            "peak_rss_mb": 142.966784,
+            "torch_imported": false
+          },
+          "threads_2": {
+            "mean_ms": 1.6809606769432623,
+            "p95_ms": 1.9512999453581865,
+            "rss_mb": 143.454208,
+            "peak_rss_mb": 143.454208,
+            "torch_imported": false
+          },
+          "threads_4": {
+            "mean_ms": 1.5075406758114696,
+            "p95_ms": 1.6834348207339638,
+            "rss_mb": 143.724544,
+            "peak_rss_mb": 143.724544,
+            "torch_imported": false
+          }
+        }
+      },
+      "cadence_10hz": {
+        "zero_shot": {
+          "step_acc": 0.8774467520403424,
+          "balanced_acc": 0.7273613429992842,
+          "macro_f1": 0.7197026943935675,
+          "per_class_acc": {
+            "Relax": 0.9476022119481461,
+            "Open": 0.5851648351648352,
+            "Close": 0.6892052194543298,
+            "Wave-In": 0.6959896507115135,
+            "Wave-Out": 0.7422434367541766,
+            "Pinch": 0.703962703962704
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9427083333333334,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.8597969610510251,
+          "balanced_acc": 0.720394628201654,
+          "macro_f1": 0.711997783579201,
+          "per_class_acc": {
+            "Relax": 0.9250294624240776,
+            "Open": 0.5865384615384616,
+            "Close": 0.6488730723606169,
+            "Wave-In": 0.7192755498059509,
+            "Wave-Out": 0.6897374701670644,
+            "Pinch": 0.752913752913753
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9088541666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 123.24860002263449,
+          "rest_short_circuit_pct": 67.2085462145843,
+          "onset_median_ms": 345.0,
+          "onset_p90_ms": 726.0000000000002,
+          "missed_onsets": 7,
+          "offset_median_ms": 310.0,
+          "missed_offsets": 29
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.8597969610510251,
+          "balanced_acc": 0.720394628201654,
+          "macro_f1": 0.711997783579201,
+          "per_class_acc": {
+            "Relax": 0.9250294624240776,
+            "Open": 0.5865384615384616,
+            "Close": 0.6488730723606169,
+            "Wave-In": 0.7192755498059509,
+            "Wave-Out": 0.6897374701670644,
+            "Pinch": 0.752913752913753
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9088541666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 121.58896247274242,
+          "rest_short_circuit_pct": 67.2085462145843,
+          "onset_median_ms": 345.0,
+          "onset_p90_ms": 726.0000000000002,
+          "missed_onsets": 7,
+          "offset_median_ms": 310.0,
+          "missed_offsets": 29
+        }
+      },
+      "cadence_20hz": {
+        "zero_shot": {
+          "step_acc": 0.8752950563516074,
+          "balanced_acc": 0.7232375940139558,
+          "macro_f1": 0.7151286129919902,
+          "per_class_acc": {
+            "Relax": 0.9464715772254283,
+            "Open": 0.5829318651066758,
+            "Close": 0.6944114149821641,
+            "Wave-In": 0.6828793774319066,
+            "Wave-Out": 0.7410501193317423,
+            "Pinch": 0.6916812100058173
+          },
+          "num_steps": 30079,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.8607666478273879,
+          "balanced_acc": 0.7243851846913384,
+          "macro_f1": 0.7096281229532635,
+          "per_class_acc": {
+            "Relax": 0.9248420956968237,
+            "Open": 0.6063317274604267,
+            "Close": 0.654577883472057,
+            "Wave-In": 0.72568093385214,
+            "Wave-Out": 0.6873508353221957,
+            "Pinch": 0.7475276323443862
+          },
+          "num_steps": 30079,
+          "trial_acc": 0.90625,
+          "num_trials": 384,
+          "calib_mean_ms": 123.00787505228072,
+          "rest_short_circuit_pct": 67.16646165098574,
+          "onset_median_ms": 285.0,
+          "onset_p90_ms": 640.0,
+          "missed_onsets": 4,
+          "offset_median_ms": 285.0,
+          "missed_offsets": 19
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.8607666478273879,
+          "balanced_acc": 0.7243851846913384,
+          "macro_f1": 0.7096281229532635,
+          "per_class_acc": {
+            "Relax": 0.9248420956968237,
+            "Open": 0.6063317274604267,
+            "Close": 0.654577883472057,
+            "Wave-In": 0.72568093385214,
+            "Wave-Out": 0.6873508353221957,
+            "Pinch": 0.7475276323443862
+          },
+          "num_steps": 30079,
+          "trial_acc": 0.90625,
+          "num_trials": 384,
+          "calib_mean_ms": 123.4931124781724,
+          "rest_short_circuit_pct": 67.16646165098574,
+          "onset_median_ms": 285.0,
+          "onset_p90_ms": 640.0,
+          "missed_onsets": 4,
+          "offset_median_ms": 285.0,
+          "missed_offsets": 19
+        }
+      }
+    },
+    "P2 Small-Compact ONNX INT8 (W=100)": {
+      "edge": {
+        "file_mb": 0.959,
+        "bench": {
+          "threads_1": {
+            "mean_ms": 1.5423473327731092,
+            "p95_ms": 2.065835031680761,
+            "rss_mb": 140.529664,
+            "peak_rss_mb": 140.529664,
+            "torch_imported": false
+          },
+          "threads_2": {
+            "mean_ms": 1.5893540034691493,
+            "p95_ms": 1.8789800931699572,
+            "rss_mb": 140.926976,
+            "peak_rss_mb": 140.926976,
+            "torch_imported": false
+          },
+          "threads_4": {
+            "mean_ms": 1.5030473393077652,
+            "p95_ms": 1.7187649733386932,
+            "rss_mb": 141.520896,
+            "peak_rss_mb": 141.520896,
+            "torch_imported": false
+          }
+        }
+      },
+      "cadence_10hz": {
+        "zero_shot": {
+          "step_acc": 0.8777121624311591,
+          "balanced_acc": 0.7281631601679855,
+          "macro_f1": 0.7205428899816111,
+          "per_class_acc": {
+            "Relax": 0.9476022119481461,
+            "Open": 0.5851648351648352,
+            "Close": 0.6903914590747331,
+            "Wave-In": 0.6972833117723156,
+            "Wave-Out": 0.7422434367541766,
+            "Pinch": 0.7062937062937062
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9453125,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.8595979032579125,
+          "balanced_acc": 0.7197511940588436,
+          "macro_f1": 0.7114210010989462,
+          "per_class_acc": {
+            "Relax": 0.9250294624240776,
+            "Open": 0.5851648351648352,
+            "Close": 0.6488730723606169,
+            "Wave-In": 0.7179818887451488,
+            "Wave-Out": 0.6885441527446301,
+            "Pinch": 0.752913752913753
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9088541666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 107.42252497584559,
+          "rest_short_circuit_pct": 67.2085462145843,
+          "onset_median_ms": 345.0,
+          "onset_p90_ms": 741.5,
+          "missed_onsets": 7,
+          "offset_median_ms": 310.0,
+          "missed_offsets": 29
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.8595979032579125,
+          "balanced_acc": 0.7197511940588436,
+          "macro_f1": 0.7114210010989462,
+          "per_class_acc": {
+            "Relax": 0.9250294624240776,
+            "Open": 0.5851648351648352,
+            "Close": 0.6488730723606169,
+            "Wave-In": 0.7179818887451488,
+            "Wave-Out": 0.6885441527446301,
+            "Pinch": 0.752913752913753
+          },
+          "num_steps": 15071,
+          "trial_acc": 0.9088541666666666,
+          "num_trials": 384,
+          "calib_mean_ms": 105.71602496202104,
+          "rest_short_circuit_pct": 67.2085462145843,
+          "onset_median_ms": 345.0,
+          "onset_p90_ms": 741.5,
+          "missed_onsets": 7,
+          "offset_median_ms": 310.0,
+          "missed_offsets": 29
+        }
+      },
+      "cadence_20hz": {
+        "zero_shot": {
+          "step_acc": 0.8754280394959939,
+          "balanced_acc": 0.72316986353909,
+          "macro_f1": 0.7152524568944146,
+          "per_class_acc": {
+            "Relax": 0.9466987776616531,
+            "Open": 0.5829318651066758,
+            "Close": 0.6944114149821641,
+            "Wave-In": 0.682230869001297,
+            "Wave-Out": 0.7416467780429594,
+            "Pinch": 0.6910994764397905
+          },
+          "num_steps": 30079,
+          "trial_acc": 0.9401041666666666,
+          "num_trials": 384
+        },
+        "calibrated_canonical": {
+          "step_acc": 0.860666910469098,
+          "balanced_acc": 0.7240900523233185,
+          "macro_f1": 0.7092688779218416,
+          "per_class_acc": {
+            "Relax": 0.9248420956968237,
+            "Open": 0.6063317274604267,
+            "Close": 0.6533888228299644,
+            "Wave-In": 0.72568093385214,
+            "Wave-Out": 0.6873508353221957,
+            "Pinch": 0.7469458987783595
+          },
+          "num_steps": 30079,
+          "trial_acc": 0.90625,
+          "num_trials": 384,
+          "calib_mean_ms": 110.63861241564155,
+          "rest_short_circuit_pct": 67.16646165098574,
+          "onset_median_ms": 285.0,
+          "onset_p90_ms": 640.0,
+          "missed_onsets": 4,
+          "offset_median_ms": 285.0,
+          "missed_offsets": 19
+        },
+        "calibrated_rotated": {
+          "step_acc": 0.860666910469098,
+          "balanced_acc": 0.7240900523233185,
+          "macro_f1": 0.7092688779218416,
+          "per_class_acc": {
+            "Relax": 0.9248420956968237,
+            "Open": 0.6063317274604267,
+            "Close": 0.6533888228299644,
+            "Wave-In": 0.72568093385214,
+            "Wave-Out": 0.6873508353221957,
+            "Pinch": 0.7469458987783595
+          },
+          "num_steps": 30079,
+          "trial_acc": 0.90625,
+          "num_trials": 384,
+          "calib_mean_ms": 109.69465001835488,
+          "rest_short_circuit_pct": 67.16646165098574,
+          "onset_median_ms": 285.0,
+          "onset_p90_ms": 640.0,
+          "missed_onsets": 4,
+          "offset_median_ms": 285.0,
+          "missed_offsets": 19
+        }
+      }
+    }
+  }
+}

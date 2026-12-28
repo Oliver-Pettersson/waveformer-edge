@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use WaveFormer-Edge in your research, please cite both this work and the original WaveFormer paper."
+title: "WaveFormer-Edge: Compressed INT8 sEMG Gesture Classifier for Embedded Robotic Hand Control"
+type: software
+authors:
+  - family-names: Pettersson
+    given-names: Oliver
+    affiliation: "ETH Robotics Club (HRI)"
+license: MIT
+repository-code: "https://github.com/Oliver-Pettersson/waveformer-edge"
+keywords:
+  - semg
+  - waveformer
+  - transformer
+  - edge-ai
+  - raspberry-pi-5
+  - onnx
+  - quantization
+  - prosthetics
+references:
+  - type: article
+    title: "WaveFormer: A Lightweight Transformer Model for sEMG-based Gesture Recognition"
+    authors:
+      - family-names: Chen
+        given-names: Yanlong
+      - family-names: Orlandi
+        given-names: Mattia
+      - family-names: Rapa
+        given-names: Pierangelo Maria
+      - family-names: Benatti
+        given-names: Simone
+      - family-names: Benini
+        given-names: Luca
+      - family-names: Li
+        given-names: Yawei
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2506.11168v3"
+    url: "https://arxiv.org/abs/2506.11168"
